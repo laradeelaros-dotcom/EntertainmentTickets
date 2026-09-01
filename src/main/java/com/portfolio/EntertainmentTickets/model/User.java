@@ -1,4 +1,4 @@
-package model;
+package com.portfolio.EntertainmentTickets.model;
 
 import jakarta.persistence.*;
 
@@ -20,7 +20,7 @@ public class User {
     private String email;
 
     @Column(nullable = false)
-    private String passawordHash;
+    private String passwordHash;
 
 
     @Column(nullable = false, updatable = false)
@@ -49,11 +49,11 @@ public class User {
     public void setEmail(String email) {
         this.email = email;
     }
-    public String getPassawordHash(){
-        return passawordHash;
+    public String getPasswordHash(){
+        return passwordHash;
     }
-    public void setPassawordHash(String passawordHash) {
-        this.passawordHash = passawordHash;
+    public void setPasswordHash(String passwordHash) {
+        this.passwordHash = passwordHash;
     }
     public LocalDateTime getCreatedAt(){
         return createdAt;
